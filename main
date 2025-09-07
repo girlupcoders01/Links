@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Girl Up Coders</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/favicon.png" rel="apple-touch-icon">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+ <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/5.0.0/mdb.min.css" rel="stylesheet" />
+
+  <link href="assets/css/style.css" rel="stylesheet">
+
+
+</head>
+
+  
+  <!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/674f42414304e3196aebefeb/1ie6plkr0';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+
+  
+<body>
+
+  <!-- ======= Header ======= -->
+  <header id="header">
+    <div class="container">
+      
+      <h1><a href="index.html">Girl Up Coders</a></h1>
+      <h2>Join fellow coders and changemakers across the world IRL and online!</h2>
+
+   <div class="social-links">
+    <a href="https://www.instagram.com/girlupcoders.guc" target="_blank" class="instagram"><i class="bi bi-instagram"></i></a>
+    <a href="https://www.linkedin.com/company/girlup-coders" target="_blank" class="linkedin"><i class="bi bi-linkedin"></i></a>
+    <a href="https://www.youtube.com/@GirlUpCoders" target="_blank" class="youtube"><i class="bi bi-youtube"></i></a>
+    <a href="https://chat.whatsapp.com/KVa57oqdq0rECWWAONwk4R" target="_blank" class="whatsapp"><i class="bi bi-whatsapp"></i></a>
+    <a href="https://community.girlup.org/topics/25103/home" target="_blank" class="community"><i class="bi bi-people"></i></a>
+</div>
+
+  </header><!-- End Header -->
+    
+</body>
+
+</html>
